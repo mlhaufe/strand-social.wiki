@@ -41,4 +41,5 @@
     > framework will be critical.
 * [Meanwhile, inside the Mastodon privacy red flag factory...](https://www.jwz.org/blog/2022/12/meanwhile-inside-the-mastodon-privacy-red-flag-factory/)
 * [Mastodon and federation](https://www.jwz.org/blog/2022/11/mastodon-and-federation/)
+* [Using your own domain as a Mastodon handle](https://www.jwz.org/blog/2022/11/using-your-own-domain-as-a-mastodon-handle/)
 * [LLM Notes](https://chatgpt.com/c/67d5945d-4f8c-8010-b7c5-c0bdfd5b3453)
