@@ -43,3 +43,4 @@
 * [Mastodon and federation](https://www.jwz.org/blog/2022/11/mastodon-and-federation/)
 * [Using your own domain as a Mastodon handle](https://www.jwz.org/blog/2022/11/using-your-own-domain-as-a-mastodon-handle/)
 * [LLM Notes](https://chatgpt.com/c/67d5945d-4f8c-8010-b7c5-c0bdfd5b3453)
+* https://arstechnica.com/tech-policy/2025/09/pay-per-output-ai-firms-blindsided-by-beefed-up-robots-txt-instructions/
